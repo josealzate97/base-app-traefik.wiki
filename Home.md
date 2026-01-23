@@ -1,6 +1,6 @@
-**#Base App Traefik**
+# **Base App Traefik**
 
-**##📌 Descripción general**
+## **📌 Descripción general**
 
 Base App Traefik es un proyecto base para levantar Traefik como proxy inverso usando Docker, pensado como punto de partida para aplicaciones modernas basadas en contenedores.
 
@@ -8,7 +8,7 @@ El objetivo del repositorio es ofrecer una estructura simple, reutilizable y fá
 
 Este proyecto es ideal para entornos de desarrollo local, pruebas y como base para arquitecturas más grandes.
 
-**###🎯 Objetivos del proyecto**
+### **🎯 Objetivos del proyecto**
 
 * Proveer una base funcional de Traefik + Docker
 
@@ -20,7 +20,7 @@ Este proyecto es ideal para entornos de desarrollo local, pruebas y como base pa
 
 * Mantener una estructura clara y entendible
 
-**##🧱 Estructura del proyecto**
+## **🧱 Estructura del proyecto**
 
 base-app-traefik/
 ├── docker-compose.yml
@@ -29,10 +29,10 @@ base-app-traefik/
 ├── build-stop.sh
 └── README.md
 
-**##📂 Descripción de archivos**
+## **📂 Descripción de archivos**
 
 
-**###docker-compose.yml**
+### **docker-compose.yml**
 
 Define el servicio principal de Traefik, incluyendo:
 
@@ -46,7 +46,7 @@ Define el servicio principal de Traefik, incluyendo:
 
 * Es el punto central para levantar el proxy inverso.
 
-**###traefik.yaml**
+### **traefik.yaml**
 
 * Archivo de configuración estática de Traefik:
 
@@ -58,7 +58,7 @@ Define el servicio principal de Traefik, incluyendo:
 
 * Opciones básicas de seguridad
 
-**### build-run.sh**
+### **build-run.sh**
 
 Script para:
 
@@ -68,7 +68,7 @@ Script para:
 
 * Evitar recordar comandos largos de Docker
 
-**### build-stop.sh**
+### **build-stop.sh**
 
 Script para:
 
@@ -76,9 +76,9 @@ Script para:
 
 * Limpiar el entorno rápidamente
 
-**## 🚀 Cómo desplegar el proyecto**
+## **🚀 Cómo desplegar el proyecto**
 
-**### 📋 Requisitos previos**
+### **📋 Requisitos previos**
 
 Asegúrate de tener instalado:
 
@@ -88,7 +88,7 @@ Asegúrate de tener instalado:
 
 * Bash (Linux / macOS recomendado)
 
-**### ▶️ Despliegue paso a paso**
+### **▶️ Despliegue paso a paso**
 
 **Clona el repositorio:**
 
@@ -111,11 +111,11 @@ chmod +x build-run.sh build-stop.sh
 Dashboard (si está habilitado):
 http://localhost:8080
 
-**### ⏹️ Detener el entorno**
+### **⏹️ Detener el entorno**
 ./build-stop.sh
 
 
-**## ➕ Cómo agregar nuevas aplicaciones**
+## **➕ Cómo agregar nuevas aplicaciones**
 
 Este proyecto está diseñado para crecer.
 
@@ -147,7 +147,7 @@ Template para stacks Docker + Traefik
 
 Aprender routing dinámico con Traefik
 
-🛣️ Roadmap (ideas futuras)
+### **🛣️ Roadmap (ideas futuras)**
 
 Soporte para HTTPS con certificados locales
 
@@ -159,12 +159,12 @@ Separación por entornos (dev / prod)
 
 Integración con redes externas
 
-**### 📄 Licencia**
+### **📄 Licencia**
 
 Este proyecto se distribuye bajo la licencia definida en el repositorio.
 Consulta el archivo LICENSE para más información.
 
-**### ✍️ Autor**
+### **✍️ Autor**
 
 Jose Alzate
 Proyecto base personal para experimentación y futuros desarrollos.

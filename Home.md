@@ -1,6 +1,6 @@
-**# Base App Traefik**
+**#Base App Traefik**
 
-**## 📌 Descripción general**
+**##📌 Descripción general**
 
 Base App Traefik es un proyecto base para levantar Traefik como proxy inverso usando Docker, pensado como punto de partida para aplicaciones modernas basadas en contenedores.
 
@@ -8,7 +8,7 @@ El objetivo del repositorio es ofrecer una estructura simple, reutilizable y fá
 
 Este proyecto es ideal para entornos de desarrollo local, pruebas y como base para arquitecturas más grandes.
 
-**## # 🎯 Objetivos del proyecto**
+**###🎯 Objetivos del proyecto**
 
 * Proveer una base funcional de Traefik + Docker
 
@@ -20,7 +20,7 @@ Este proyecto es ideal para entornos de desarrollo local, pruebas y como base pa
 
 * Mantener una estructura clara y entendible
 
-**## 🧱 Estructura del proyecto**
+**##🧱 Estructura del proyecto**
 
 base-app-traefik/
 ├── docker-compose.yml
@@ -29,10 +29,10 @@ base-app-traefik/
 ├── build-stop.sh
 └── README.md
 
-**## 📂 Descripción de archivos**
+**##📂 Descripción de archivos**
 
 
-**### docker-compose.yml**
+**###docker-compose.yml**
 
 Define el servicio principal de Traefik, incluyendo:
 
@@ -46,7 +46,7 @@ Define el servicio principal de Traefik, incluyendo:
 
 * Es el punto central para levantar el proxy inverso.
 
-**### traefik.yaml**
+**###traefik.yaml**
 
 * Archivo de configuración estática de Traefik:
 
